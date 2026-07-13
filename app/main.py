@@ -15,13 +15,25 @@ def main():
                 print()
                 task = menu.get_title()
                 task_manager.add_task(task)
+                menu.add_success_msg()
             case 2:
                 print()
                 tasks = task_manager.view_tasks()
                 menu.show_tasks(tasks)
             case 3:
-                print()
-                pass
+                try:
+                    print()
+                    task_number = int(menu.get_del_num())  
+                    task_manager.delete_task(task_number)
+                    menu.delete_success_msg()
+                except ValueError:
+                    print()
+                    menu.value_error_msg()
+                    continue
+                except IndexError:
+                    print()
+                    menu.index_error_msg()
+                    continue
             case 4:
                 break
     
