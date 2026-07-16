@@ -1,4 +1,5 @@
 def show_menu():
+    print("=======Task manager=======")
     print("1. Add Task.\n2. View Tasks.\n3. Delete Task.\n4. Exit.")
     choice = input("\nEnter your choice: ")
     return choice
@@ -25,8 +26,14 @@ def add_success_msg():
 def delete_success_msg():
     print("* Task has been deleted successfyully *")
 
+def save_success_msg():
+    print("* Tasks have been saved successfully *")
+
 def value_error_msg():
     print("* Pls enter a number *")
 
 def index_error_msg():
     print("* Pls enter a valid number *")
+
+def app_exit():
+    print("* App closed *")

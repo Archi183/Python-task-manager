@@ -1,4 +1,16 @@
-tasks = []
+import json, os
+
+file_path = "app/tasks.json"
+
+
+# When app starts:
+if not os.path.exists(file_path):
+    with open(file_path, 'w') as f:
+        json.dump([], f)
+
+with open(file_path, 'r') as file:
+    tasks = json.load(file)
+
 
 def push_task(task):
     tasks.append(task)
@@ -8,3 +20,7 @@ def get_tasks():
 
 def pop_task(task_index):
     tasks.pop(task_index)
+
+def save_json():
+    with open(file_path, 'w') as f:
+        json.dump(tasks, f)

@@ -16,6 +16,7 @@ def main():
                 task = menu.get_title()
                 task_manager.add_task(task)
                 menu.add_success_msg()
+                menu.save_success_msg()
             case 2:
                 print()
                 tasks = task_manager.view_tasks()
@@ -26,6 +27,7 @@ def main():
                     task_number = int(menu.get_del_num())  
                     task_manager.delete_task(task_number)
                     menu.delete_success_msg()
+                    menu.save_success_msg()
                 except ValueError:
                     print()
                     menu.value_error_msg()
@@ -35,6 +37,7 @@ def main():
                     menu.index_error_msg()
                     continue
             case 4:
+                menu.app_exit()
                 break
     
 
