@@ -54,8 +54,7 @@ project/
 
 3. Run:
 
-```
-bash:
+```bash
 python app/main.py
 ```
 
