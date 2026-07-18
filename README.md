@@ -30,7 +30,6 @@ project/
 │   ├── task_manager.py
 │   └── tasks.json
 │
-├── tests/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
