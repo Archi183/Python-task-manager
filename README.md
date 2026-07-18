@@ -20,7 +20,7 @@ This project was built as part of my journey toward becoming a Python Backend De
 
 ## Project Structure
 
-
+```
 project/
 │
 ├── app/
@@ -34,6 +34,7 @@ project/
 ├── README.md
 ├── requirements.txt
 └── .gitignore
+```
 
 ---
 
